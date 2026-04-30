@@ -1,0 +1,402 @@
+[30.04.2026 21:26] BROOOO: <!DOCTYPE html>
+
+<html lang="ru">
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>Слои почвы ULTRA</title>
+
+<style>
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;600;800;900&display=swap');
+
+*{
+
+  margin:0;
+
+  padding:0;
+
+  box-sizing:border-box;
+
+}
+
+body{
+
+  font-family:Montserrat;
+
+  overflow-x:hidden;
+
+  color:#123;
+
+}
+
+/* 🌈 ДИКАЯ ПРИРОДНАЯ ПОДСВЕТКА */
+
+.background{
+
+  position:fixed;
+
+  width:100%;
+
+  height:120%;
+
+  background: linear-gradient(120deg,#7CFF6B,#FFE66D,#4CAF50,#A8E6CF);
+
+  background-size:300% 300%;
+
+  animation: bgmove 6s infinite alternate;
+
+  z-index:-3;
+
+}
+
+@keyframes bgmove{
+
+  0%{background-position:0% 50%;}
+
+  100%{background-position:100% 50%;}
+
+}
+
+/* 🍃 ЛИСТЬЯ (АНИМАЦИЯ) */
+
+.leaf{
+
+  position:fixed;
+
+  width:40px;
+
+  height:40px;
+
+  background:url('https://upload.wikimedia.org/wikipedia/commons/2/29/Autumn_Leaf_icon.png');
+
+  background-size:cover;
+
+  opacity:0.4;
+
+  animation: fall 5s linear infinite;
+
+  z-index:-1;
+
+}
+
+@keyframes fall{
+
+  0%{transform:translateY(-10%) rotate(0deg);}
+
+  100%{transform:translateY(110vh) rotate(360deg);}
+
+}
+
+/* 📦 СЕКЦИИ */
+
+.section{
+
+  min-height:100vh;
+
+  display:flex;
+
+  justify-content:center;
+
+  align-items:center;
+
+  padding:50px 20px;
+
+  opacity:0;
+
+  transform:translateY(60px) scale(0.95);
+
+  transition:0.5s ease;   /* ⚡ БЫСТРЕЕ АНИМАЦИЯ */
+
+}
+
+.section.show{
+
+  opacity:1;
+
+  transform:translateY(0) scale(1);
+
+}
+
+/* 🧊 КАРТОЧКА */
+
+.card{
+
+  max-width:950px;
+
+  width:100%;
+
+  padding:30px;
+
+  border-radius:30px;
+
+  background:rgba(255,255,255,0.7);
+
+  backdrop-filter:blur(12px);
+
+  border:2px solid rgba(0,255,120,0.3);
+
+  box-shadow:0 0 30px rgba(0,255,100,0.25);
+
+  transition:0.3s;
+
+}
+
+.card:hover{
+
+  transform:scale(1.05) rotate(-1deg);
+
+  box-shadow:0 0 60px rgba(0,255,100,0.4);
+
+}
+
+/* ✨ ТЕКСТ */
+
+h1{
+
+  font-size:60px;
+
+  color:#1b5e20;
+
+  text-shadow:0 0 20px rgba(0,255,100,0.4);
+
+}
+
+h2{
+
+  font-size:28px;
+
+  margin-bottom:10px;
+
+}
+
+p{
+
+  font-size:18px;
+
+  line-height:1.8;
+
+}
+
+/* 🌿 ЦВЕТА СЛОЁВ */
+
+.humus{color:#2e7d32;}
+
+.leach{color:#f9a825;}
+
+.middle{color:#6d4c41;}
+
+.bedrock{color:#37474f;}
+
+.deep{color:#263238;}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="background"></div>
+
+<!-- 🍃 листья -->
+
+<div class="leaf" style="left:10%; animation-delay:0s;"></div>
+
+<div class="leaf" style="left:30%; animation-delay:1s;"></div>
+
+<div class="leaf" style="left:50%; animation-delay:2s;"></div>
+
+<div class="leaf" style="left:70%; animation-delay:3s;"></div>
+
+<div class="leaf" style="left:90%; animation-delay:4s;"></div>
+
+<!-- 🌍 INTRO -->
+
+<div class="section show">
+
+  <div class="card">
+
+    <h1>🌍 СЛОИ ПОЧВЫ</h1>
+
+    <p>
+
+      Почва — это живая система Земли. Она движется, меняется, дышит.
+
+      Каждый слой — это отдельный мир со своими процессами, химией и жизнью.
+
+    </p>
+
+  </div>
+
+</div>
+
+<!-- 🍃 HUMUS -->
+
+<div class="section">
+
+  <div class="card">
+
+    <h2 class="humus">🍃 Гумусовый слой</h2>
+
+    <p>
+
+      Самый живой и активный слой почвы. Здесь происходит разложение растений, листьев и органических остатков.
+
+    </p>
+
+    <p>
+
+      Микроорганизмы работают постоянно, превращая мёртвую органику в питательные вещества.
+
+    </p>
+
+    <p>
+
+      Это главный источник жизни для растений — без него почва становится пустой и сухой.
+
+    </p>
+
+  </div>
+
+</div>
+
+<!-- 💧 LEACHING -->
+
+<div class="section">
+
+  <div class="card">
+
+    <h2 class="leach">💧 Слой вымывания</h2>
+
+    <p>
+
+      Здесь вода “работает как транспорт”. Она вымывает минеральные вещества из верхнего слоя вниз.
+
+    </p>
+
+    <p>
+
+      Из-за этого верхняя почва становится легче, а нижние слои — богаче минералами.
+
+    </p>
+
+  </div>
+
+</div>
+
+<!-- 🌿 MIDDLE -->
+
+<div class="section">
+
+  <div class="card">
+
+    <h2 class="middle">🌿 Промежуточный слой</h2>
+
+    <p>
+
+      Это зона смешивания. Здесь органика встречается с минералами.
+
+    </p>
+
+    <p>
+
+      Почва становится плотнее, темнее и стабильнее.
+
+    </p>
+
+  </div>
+
+</div>
+
+<!-- 🪨 BEDROCK -->
+
+<div class="section">
+
+  <div class="card">
+
+    <h2 class="bedrock">🪨 Материнская порода</h2>
+
+    <p>
+[30.04.2026 21:26] BROOOO: Твёрдая основа почвы. Камни, горные породы, которые очень медленно разрушаются.
+
+    </p>
+
+    <p>
+
+      Именно из них со временем появляется вся почва.
+
+    </p>
+
+  </div>
+
+</div>
+
+<!-- 🌑 DEEP -->
+
+<div class="section">
+
+  <div class="card">
+
+    <h2 class="deep">🌑 Слой под породой</h2>
+
+    <p>
+
+      Глубокие слои Земли. Очень плотные структуры и высокое давление.
+
+    </p>
+
+    <p>
+
+      Это уже почти “внутренний мир планеты”.
+
+    </p>
+
+  </div>
+
+</div>
+
+<!-- ✨ FINAL -->
+
+<div class="section">
+
+  <div class="card">
+
+    <h1>⚡ ФИНАЛ</h1>
+
+    <p>
+
+      Почва — это не просто земля. Это живая система, где всё связано.
+
+      Каждый слой важен и создаёт жизнь на планете.
+
+    </p>
+
+  </div>
+
+</div>
+
+<script>
+
+const sections = document.querySelectorAll('.section');
+
+window.addEventListener('scroll', () => {
+
+  sections.forEach(sec=>{
+
+    if(sec.getBoundingClientRect().top < window.innerHeight - 100){
+
+      sec.classList.add('show');
+
+    }
+
+  });
+
+});
+
+</script>
+
+</body>
+
+</html>
